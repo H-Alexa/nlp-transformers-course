@@ -1,0 +1,29 @@
+name: ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - ipywidgets
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pip:
+      - torch
+      - torchvision
+      - torchaudio
+      - transformers
+      - datasets
+      - tokenizers
+      - evaluate
+      - accelerate
+      - sentencepiece
+      - sentence-transformers

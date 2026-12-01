@@ -1,0 +1,22 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+data/
+scratch/
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/
+wandb/
+
+# large arrays / datasets
+*.npy
+*.npz
+*.pkl
+*.h5
+*.parquet
+*.zip
+*.tar.gz
