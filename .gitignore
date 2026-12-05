@@ -20,3 +20,5 @@ wandb/
 *.parquet
 *.zip
 *.tar.gz
+train/
+val/
